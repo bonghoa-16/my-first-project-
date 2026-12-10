@@ -1,15 +1,15 @@
-Xin chào 👋
+#Xin chào 👋
 Tôi là Bonghoa.
 
-Mục tiêu của tôi
-Học GitHub
-Học AI
-Xây dựng website cá nhân
-Kiếm thu nhập online
-Kỹ năng đang học
-GitHub
-Copilot
-AI
-Content Marketing
-Dự án
+##Mục tiêu của tôi
+-Học GitHub
+-Học AI
+-Xây dựng website cá nhân
+-Kiếm thu nhập online
+##Kỹ năng đang học
+-GitHub
+-opilot
+-AI
+-Content Marketing
+##Dự án
 Đây là repository đầu tiên của tôi.
