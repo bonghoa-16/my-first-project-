@@ -6,7 +6,7 @@ Tôi là Bonghoa.
 - Học AI
 - Xây dựng website cá nhân
 - Kiếm thu nhập online
-## K ỹ năng đang học
+## Kỹ năng đang học
 - GitHub
 - Copilot
 - AI
